@@ -1,0 +1,61 @@
+@charset "UTF-8";
+
+h1{
+  font-family: 'Bigshot One', 'Chiron Sung HK', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(0, 0, 0);
+  font-size: 5rem;
+  text-align: center;
+}
+.uk{
+    text-align: center;
+    
+}
+.pr{
+    text-align: center;
+    font-size: 2rem;
+    font-family: "Bigshot One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.Introduction{
+    background-color: rgb(58, 162, 240);
+    padding: 50px;
+}
+.intro{
+    font-size: 1.5rem;
+}
+.INVINCIBLE{
+    text-align: center;
+    background-color: rgb(255, 237, 24);
+    padding: 10px;
+}
+
+.menu li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    width: 160px;
+
+}
+
+.menu a{
+    display: block;
+    background-color: rgb(58, 162, 240);
+    color: rgb(255, 237, 24);
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 1.2rem;
+    font-family: "Chiron Sung HK", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.menu a:hover{
+  background-color: rgb(58, 162, 240);  
+  color: rgb(0, 0, 0);
+  font-family: "Bigshot One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
